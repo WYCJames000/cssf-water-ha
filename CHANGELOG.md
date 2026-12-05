@@ -15,6 +15,3 @@
 - `--dry-run` 取数自检、失败时发布 `offline` 可用性状态。
 - systemd 用户级 service/timer 示例（每日 06:23）。
 - 离线单元测试与 GitHub Actions CI。
-
-[Unreleased]: https://github.com/WYCJames000/cssf-water-ha/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/WYCJames000/cssf-water-ha/releases/tag/v1.0.0
