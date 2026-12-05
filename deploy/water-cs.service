@@ -1,0 +1,11 @@
+[Unit]
+Description=CSSF water usage poller (MQTT discovery for Home Assistant)
+Documentation=https://github.com/WYCJames000/cssf-water-ha
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/cssf-water-ha
+ExecStart=%h/cssf-water-ha/.venv/bin/water-cs --config %h/cssf-water-ha/config.json
+Nice=10

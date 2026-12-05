@@ -1,0 +1,15 @@
+{
+  "auth": "REPLACE_WITH_YOUR_AUTH_JWT",
+  "meter": "REPLACE_WITH_YOUR_METER_NO",
+  "openid": "REPLACE_WITH_YOUR_WECHAT_OPENID",
+  "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 MicroMessenger/8.0.0",
+  "start_month": "201901",
+  "end_month": "",
+  "mqtt": {
+    "host": "127.0.0.1",
+    "port": 1883,
+    "username": "mqtt-user",
+    "password": "mqtt-password",
+    "client_id_prefix": "water-cs"
+  }
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "RECMONTH": "202606",
+    "REC_LASTCODE": "396",
+    "REC_CURRCODE": "410",
+    "WATERUSE": "14",
+    "ZJE": "40.74",
+    "QFJE": "12.50",
+    "READ_DATE": "2026/5/28 0:00:00"
+  },
+  {
+    "RECMONTH": "202608",
+    "REC_LASTCODE": "410",
+    "REC_CURRCODE": "424",
+    "WATERUSE": "14",
+    "ZJE": "40.74",
+    "QFJE": "0",
+    "READ_DATE": "2026/7/28 0:00:00"
+  },
+  {
+    "RECMONTH": "202610",
+    "REC_LASTCODE": "424",
+    "REC_CURRCODE": "438",
+    "WATERUSE": "14",
+    "ZJE": "40.74",
+    "QFJE": "0",
+    "READ_DATE": "2026/9/28 0:00:00"
+  }
+]

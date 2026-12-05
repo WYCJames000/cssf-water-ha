@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cssf-water-ha"
+version = "1.0.0"
+description = "江苏中法水务用水数据 -> MQTT -> Home Assistant（纯标准库轮询器）"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "WYCJames000" }]
+keywords = ["home-assistant", "mqtt", "water-meter", "cssf", "changshu"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Home Automation",
+]
+dependencies = []
+
+[project.scripts]
+water-cs = "water_cs.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/WYCJames000/cssf-water-ha"
+Issues = "https://github.com/WYCJames000/cssf-water-ha/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
